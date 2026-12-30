@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=STIX+Two+Text:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;900&family=Readex+Pro:wght@300;500;700&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
+<title>ملخص Fluid Mechanics للامتحان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<input type="radio" name="v" id="r0" checked><input type="radio" name="v" id="r1"><input type="radio" name="v" id="r2"><input type="radio" name="v" id="r3"><div id="home">
+<header><h1>مراجعة كاملة<em>ميكانيكا موائع</em></h1>
+<svg class="wave" viewBox="0 0 240 24" aria-hidden="true"><path d="M0 12q15-12 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+<p>اختار الباب وابدأ مذاكرة</p></header>
+<div class="list"><label class="big" for="r1"><b>1</b><span>الباب الأول<small>مقدمة ومفاهيم أساسية</small></span></label><label class="big" for="r2"><b>2</b><span>الباب التاني<small>خواص الموائع</small></span></label><label class="big" for="r3"><b>3</b><span>الباب التالت<small>الطاقة والكفاءة</small></span></label></div>
+<footer><p>للتواصل معايا</p><div class="social">
+<a class="wa" href="https://wa.me/201091139568" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8c-1 3 4 8 7 7l.5-2-2.5-1-1 1c-1-.3-2.700-2-3-3l1-1-1-2z"/></svg>واتساب</a>
+<a class="tg" href="https://t.me/HRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.500L18 7l-7 8 7 5z"/></svg>تليجرام</a>
+</div></footer></div>
+
+<section id="c1"><label class="back" for="r0">رجوع للأبواب</label>
+<h2>الباب الأول: مقدمة ومفاهيم أساسية</h2>
+
+<article><h3><span>Fluid Dynamics</span></h3>
+<p>ميكانيكا الموائع بتتسمى كمان Fluid Dynamics، باعتبار المائع الساكن حالة خاصة من الحركة بسرعة صفر.</p></article>
+
+<article><h3><span>What is a Fluid?</span></h3>
+<p>المائع هو المادة في الحالة السائلة أو الغازية.</p>
+<div class="def"><span>التعريف</span><p dir="ltr">A fluid deforms continuously under a shear stress, no matter how small.</p></div>
+<ul><li>الصلب بيقاوم إجهاد القص بتشوه ثابت، والإجهاد يتناسب مع الانفعال (strain).</li>
+<li>المائع بيفضل يتشوه، والإجهاد يتناسب مع معدل الانفعال (strain rate).</li></ul></article>
+
+<article><h3><span>No-Slip Condition</span></h3>
+<p>المائع الملامس لسطح صلب "بيلزق" فيه، وسرعته بالنسبة للسطح = صفر.</p>
+<ul><li>السبب: اللزوجة (viscosity).</li>
+<li>بينتج عنه: velocity profile و boundary layer و skin friction drag.</li></ul></article>
+
+<article><h3><span>Viscous vs Inviscid</span></h3>
+<ul><li><b class="term">Viscous flow</b>تأثير الاحتكاك فيه كبير.</li>
+<li><b class="term">Inviscid region</b>قوى اللزوجة فيها مهملة مقارنة بقوى القصور والضغط (غالباً بعيد عن الأسطح).</li></ul></article>
+
+<article><h3><span>Internal vs External</span></h3>
+<ul><li><b class="term">Internal</b>المائع محاط بالكامل بأسطح صلبة، زي المية في ماسورة.</li>
+<li><b class="term">External</b>سريان غير محدود فوق سطح، زي الهوا حوالين كورة.</li>
+<li><b class="term">Open-channel</b>مجرى مليان جزئياً وله سطح حر، زي الأنهار والترع.</li></ul></article>
+
+<article><h3><span>Compressible vs Incompressible</span></h3>
+<ul><li><b class="term">Incompressible</b>الكثافة شبه ثابتة (السوائل غالباً).</li>
+<li><b class="term">Compressible</b>الكثافة بتتغير بشكل واضح (الغازات).</li></ul>
+<div class="f"><div>Ma = <span class="fr"><span>V</span><span>c</span></span></div><div>V: speed of flow</div><div>c: speed of sound</div></div>
+<p>سرعة الصوت في الهوا ≈ <bdi>346 m/s</bdi>.</p>
+<ul><li><bdi>Ma = 1</bdi> sonic، <bdi>Ma &lt; 1</bdi> subsonic، <bdi>Ma &gt; 1</bdi> supersonic.</li>
+<li>لو <bdi>Ma &lt; 0.3</bdi> (حوالي 100 m/s للهوا) نعتبر الغاز incompressible.</li></ul></article>
+
+<article><h3><span>Laminar vs Turbulent</span></h3>
+<ul><li><b class="term">Laminar</b>طبقات ناعمة ومنظمة (زيوت بسرعة قليلة).</li>
+<li><b class="term">Turbulent</b>عشوائي وفيه تذبذب في السرعة (هوا بسرعة عالية).</li>
+<li><b class="term">Transitional</b>بيتبدل بين الاتنين. والمعيار هو Reynolds number.</li></ul></article>
+
+<article><h3><span>Natural vs Forced</span></h3>
+<ul><li><b class="term">Forced</b>الحركة بوسيلة خارجية زي pump أو fan.</li>
+<li><b class="term">Natural</b>الحركة بسبب buoyancy: الدافي يطلع والبارد ينزل.</li></ul></article>
+
+<article><h3><span>Steady vs Unsteady</span></h3>
+<ul><li><b class="term">Steady</b>لا تغير مع الزمن عند نقطة.</li>
+<li><b class="term">Uniform</b>لا تغير مع المكان.</li>
+<li><b class="term">Transient</b>للسريان أثناء التطور (بداية التشغيل). <b>Periodic:</b> يتذبذب حول متوسط ثابت.</li></ul></article>
+
+<article><h3><span>1D, 2D, 3D Flows</span></h3>
+<p>حسب عدد الاتجاهات اللي السرعة بتتغير فيها. في الماسورة: منطقة الدخول 2D (في <bdi>r, z</bdi>)، والـ fully developed تبقى 1D (في <bdi>r</bdi> بس).</p></article>
+
+<article><h3><span>System و Control Volume</span></h3><div class="def"><span>التعريف</span><p dir="ltr">A <mark>system</mark> is a quantity of matter or a region in space chosen for study.</p></div><div class="cmp"><div class="vs"><h4 dir="ltr">Closed system</h4><small>اسمه كمان control mass</small><svg viewBox="0 0 200 80" dir="ltr"><rect x="55" y="10" width="90" height="60" rx="10"/><circle cx="80" cy="30" r="5"/><circle cx="112" cy="48" r="5"/><circle cx="125" cy="25" r="5"/><path d="M100 79V60M93 67l7-8 7 8"/></svg><p>كمية كتلة ثابتة بندرسها.</p><dl><dt>الكتلة</dt><dd>ما تعديش</dd><dt>الطاقة</dt><dd>تعدي</dd></dl></div><div class="vs"><h4 dir="ltr">Open system</h4><small>اسمه كمان control volume</small><svg viewBox="0 0 200 80" dir="ltr"><rect x="55" y="10" width="90" height="60" rx="10" stroke-dasharray="7 5"/><circle cx="80" cy="30" r="5"/><circle cx="112" cy="48" r="5"/><circle cx="125" cy="25" r="5"/><path d="M8 40H50M42 33l9 7-9 7M150 40H192M184 33l9 7-9 7"/></svg><p>منطقة في الفراغ، غالباً حوالين compressor أو turbine أو nozzle.</p><dl><dt>الكتلة</dt><dd>تعدي</dd><dt>الطاقة</dt><dd>تعدي</dd></dl></div></div></article>
+
+<article><h3><span>مسألة 1-12</span></h3>
+<p>احسب كتلة ووزن الهوا في غرفة <bdi>6×6×8 m</bdi>، والكثافة <bdi>1.16 kg/m³</bdi>.</p>
+<details><summary>الحل</summary><div class="f"><div>V = 6×6×8</div><div>= 288 m³</div><div>m = ρV</div><div>= 1.16×288</div><div>= 334.08 kg</div><div>W = mg</div><div>= 334.08×9.81 ≈ 3277 N</div></div></details></article>
+
+<article><h3><span>مسألة 1-13</span></h3>
+<p>تانك بلاستيك كتلته <bdi>6 kg</bdi> وحجمه <bdi>0.18 m³</bdi> مليان مية. احسب وزن المجموعة.</p>
+<details><summary>الحل</summary><div class="f"><div>m<sub>water</sub> = 1000×0.18</div><div>= 180 kg</div><div>m<sub>total</sub> = 180 + 6</div><div>= 186 kg</div><div>W = 186×9.81 ≈ 1825 N</div></div></details></article>
+</section>
+
+<section id="c2"><label class="back" for="r0">رجوع للأبواب</label>
+<h2>الباب الثاني: خواص الموائع</h2>
+
+<article><h3><span>Intensive و Extensive</span></h3>
+<ul><li><b class="term">Intensive</b>لا تعتمد على الكتلة (T, P, ρ).</li>
+<li><b class="term">Extensive</b>تعتمد على حجم النظام (الكتلة، الحجم، كمية الحركة).</li></ul></article>
+
+<article><h3><span>Continuum</span></h3>
+<p>بنعتبر المائع مادة متصلة متجانسة من غير فراغات. صالح طول ما حجم النظام كبير مقارنة بالمسافة بين الجزيئات.</p></article>
+
+<article><h3><span>Density, SG, Specific Weight</span></h3>
+<div class="f"><div>ρ = <span class="fr"><span>m</span><span>V</span></span> (kg/m³)</div><div>SG = <span class="fr"><span>ρ</span><span>ρ<sub>H₂O</sub></span></span></div><div>(ρ<sub>H₂O</sub> = 1000 at 4°C)</div><div>γs = ρg (N/m³)</div></div></article>
+
+<article><h3><span>Ideal Gas</span></h3>
+<div class="f"><div>Pv = RT</div><div>P = ρRT</div><div>R = <span class="fr"><span>Ru</span><span>M</span></span></div></div>
+<p><bdi>P</bdi> ضغط مطلق و <bdi>T</bdi> بالكلفن.</p>
+<details><summary>مثال 2-1: هوا في غرفة 4×5×6 m عند 100 kPa و 25°C</summary>
+<div class="f"><div>ρ = <span class="fr"><span>100</span><span>(0.287×298.15)</span></span></div><div>= 1.17 kg/m³</div><div>SG = 0.00117</div><div>m = 1.17×120</div><div>= 140 kg</div></div></details></article>
+
+<article><h3><span>Cavitation</span></h3>
+<p>لو ضغط السائل نزل تحت ضغط البخار (vapor pressure) بيتكون فقاعات، ولما تنهار بتعمل موجات ضغط عالية.</p>
+<ul><li>بتقلل الأداء وتعمل تآكل في ريش الـ impeller وضوضاء واهتزاز.</li>
+<li>مهمة جداً في تصميم الـ hydraulic turbines والـ pumps.</li></ul></article>
+
+<article><h3><span>Enthalpy</span></h3>
+<p>مجموع <bdi>u</bdi> و <bdi>Pv</bdi>، و <bdi>P/ρ</bdi> هي الـ flow energy.</p>
+<div class="f"><div>h = u + Pv</div><div>= u + P/ρ</div></div></article>
+
+<article><h3><span>Coefficient of Compressibility</span></h3>
+<p>وبيتسمى bulk modulus of elasticity.</p>
+<div class="f"><div>κ = −v (∂P/∂v)<sub>T</sub></div><div>= ρ (∂P/∂ρ)<sub>T</sub> (Pa)</div></div>
+<p>للغاز المثالي: <bdi>κ = P</bdi>.</p></article>
+
+<article><h3><span>Coefficient of Volume Expansion</span></h3>
+<p>كثافة المائع غالباً بتتأثر بالحرارة أكتر من الضغط.</p>
+<div class="f"><div>β = (1/v)(∂v/∂T)<sub>P</sub></div><div>= −(1/ρ)(∂ρ/∂T)<sub>P</sub> (1/K)</div></div>
+<p>للغاز المثالي: <bdi>β = 1/T</bdi>.</p></article>
+
+<article><h3><span>Viscosity</span></h3>
+<p>زي ما بيحصل احتكاك بين جسمين صلبين عكس اتجاه الحركة، المائع كمان فيه مقاومة داخلية للحركة.</p>
+<div class="f"><div>T = FR</div><div>= μ <span class="fr"><span>2πR³ωL</span><span>ℓ</span></span></div><div>= μ <span class="fr"><span>4π²R³ṅL</span><span>ℓ</span></span></div></div></article>
+
+<article><h3><span>مثال 2-3: Viscometer</span></h3>
+<p><bdi>L=0.4 m, R=0.06 m, ℓ=0.0015 m, ṅ=300 rpm, T=1.8 N·m</bdi></p>
+<div class="f"><div>μ = <span class="fr"><span>Tℓ</span><span>(4π²R³ṅL)</span></span></div><div>ṅ = <span class="fr"><span>300</span><span>60</span></span></div><div>= 5 s⁻¹</div><div>μ = 0.158 N·s/m²</div></div></article>
+
+<article><h3><span>Surface Tension</span></h3>
+<p>قوة الشد لكل وحدة طول على سطح السائل، بسبب التجاذب بين الجزيئات. وحدتها <bdi>N/m</bdi> أو <bdi>J/m²</bdi>.</p>
+<div class="f"><div>F = 2bσs (liquid film on a wire frame)</div></div></article>
+
+<article><h3><span>مسألة 2-10</span></h3>
+<p><bdi>L=5 ft</bdi>، القطر الداخلي للأسطوانة الخارجية <bdi>6 in</bdi>، الخلوص <bdi>0.035 in</bdi>، <bdi>250 rpm</bdi>، <bdi>T=1.2 lbf·ft</bdi>. احسب <bdi>μ</bdi>.</p>
+<details><summary>الحل</summary><p>الأسطوانة الخارجية هي اللي بتلف، فأخدنا <bdi>R = 3 in</bdi>.</p>
+<div class="f"><div>R = 0.25 ft</div><div>ℓ = <span class="fr"><span>0.035</span><span>12</span></span></div><div>= 0.002917 ft</div><div>ṅ = <span class="fr"><span>250</span><span>60</span></span></div><div>= 4.167 s⁻¹</div><div>μ = <span class="fr"><span>Tℓ</span><span>(4π²R³ṅL)</span></span> ≈ 2.72×10⁻⁴ lbf·s/ft²</div></div></details></article>
+
+<article><h3><span>مسألة 2-11</span></h3>
+<p>لوح <bdi>30×30 cm</bdi> بيتسحب بسرعة <bdi>V = 3 m/s</bdi> في زيت سمكه <bdi>3.6 mm</bdi> و <bdi>μ = 0.027 Pa·s</bdi>، بين لوح ثابت ولوح سرعته <bdi>Vw = 0.3 m/s</bdi>.</p>
+<details><summary>طريقة الحل</summary>
+<p>رسمة المسألة مش موجودة في الملف. محتاجين منها <bdi>h1</bdi> (ناحية اللوح الثابت) و <bdi>h2</bdi> (ناحية المتحرك) واتجاه <bdi>Vw</bdi>.</p>
+<div class="f"><div>F = μA [ V/h1 + (V ± Vw)/h2 ]</div><div>A = 0.09 m²</div></div>
+<p>علامة <bdi>+</bdi> لو <bdi>Vw</bdi> عكس اتجاه اللوح، و <bdi>−</bdi> لو نفس الاتجاه. ولو عكس، السرعة صفر على بعد <bdi>y = h2·Vw/(V+Vw)</bdi> من اللوح المتحرك.</p></details></article>
+<article data-proof="1"><h3><span>إثبات Continuity equation</span></h3><p class="hook">احفظها كده: <b>كتلة ← حجم ← مساحة × مسافة ← سرعة × زمن</b></p><svg class="dg" viewBox="0 0 320 130" dir="ltr"><path d="M20 15H120C160 15 160 45 200 45H300V85H200C160 85 160 115 120 115H20Z"/><rect x="50" y="15" width="30" height="100"/><rect x="230" y="45" width="55" height="40"/><text x="45" y="70">A₁ v₁</text><text x="232" y="70">A₂ v₂</text><text x="52" y="128">Δx₁</text><text x="245" y="105">Δx₂</text></svg><button class="test" type="button">اختبر حفظك</button><div class="step"><b><i>1</i>الكتلة محفوظة</b><p>اللي يدخل الماسورة في زمن Δt لازم يطلع قده.</p><div class="f"><div>Δm₁ = Δm₂</div></div></div><div class="step"><b><i>2</i>حوّل الكتلة لحجم</b><p>لأن m = ρV.</p><div class="f"><div>ρΔV₁ = ρΔV₂</div></div></div><div class="step"><b><i>3</i>الحجم = مساحة × مسافة</b><p>والكثافة تتشال من الطرفين لأنها ثابتة (incompressible).</p><div class="f"><div>A₁Δx₁ = A₂Δx₂</div></div></div><div class="step"><b><i>4</i>المسافة = سرعة × زمن</b><p>عوّض عن Δx واشطب Δt.</p><div class="f"><div>A₁v₁Δt = A₂v₂Δt</div></div></div><div class="step"><b><i>5</i>النتيجة</b><p>المساحة تصغر، السرعة تكبر.</p><div class="f"><div>A₁v₁ = A₂v₂</div><div>Av = const</div><div>Q = Av (m³/s)</div><div>ṁ = ρQ (kg/s)</div></div></div></article><article data-proof="1"><h3><span>إثبات Bernoulli's equation</span></h3><p class="hook">احفظها كده: <b>قوة ← شغل ← صافي الشغل ← طاقة حركة ووضع ← اقسم على ΔV ← رتّب</b><br>الفروض: steady, incompressible, inviscid, along a streamline.</p><svg class="dg" viewBox="0 0 320 170" dir="ltr"><path d="M20 105H90C160 105 160 20 230 20H300V60H235C180 60 170 140 95 140H20Z"/><path fill="none" d="M10 160H310M35 140V160M290 60V160"/><text x="30" y="128">P₁ v₁ →</text><text x="235" y="45">P₂ v₂</text><text x="42" y="156">y₁</text><text x="268" y="115">y₂</text></svg><button class="test" type="button">اختبر حفظك</button><div class="step"><b><i>1</i>القوة عند الطرفين</b><p>القوة = ضغط × مساحة.</p><div class="f"><div>F₁ = P₁A₁</div><div>F₂ = P₂A₂</div></div></div><div class="step"><b><i>2</i>الشغل عند كل طرف</b><p>W₂ سالب لأن F₂ عكس اتجاه الحركة.</p><div class="f"><div>W₁ = F₁Δx₁ = P₁ΔV</div><div>W₂ = −F₂Δx₂ = −P₂ΔV</div></div></div><div class="step"><b><i>3</i>صافي الشغل</b><p>اجمعهم، و ΔV واحد لأن المائع incompressible.</p><div class="f"><div>W<sub>net</sub> = (P₁ − P₂)ΔV</div></div></div><div class="step"><b><i>4</i>الشغل = التغير في الطاقة</b><p>طاقة حركة + طاقة وضع.</p><div class="f"><div>W<sub>net</sub> = ΔKE + ΔPE</div></div></div><div class="step"><b><i>5</i>اكتب الطاقتين</b><p>دايماً (النهاية − البداية).</p><div class="f"><div>ΔKE = <span class="fr"><span>1</span><span>2</span></span>Δm v₂² − <span class="fr"><span>1</span><span>2</span></span>Δm v₁²</div><div>ΔPE = Δm g y₂ − Δm g y₁</div></div></div><div class="step"><b><i>6</i>اقسم على ΔV</b><p>وافتكر إن Δm / ΔV = ρ.</p><div class="f"><div>P₁ − P₂ = <span class="fr"><span>1</span><span>2</span></span>ρ(v₂² − v₁²)</div><div>+ ρg(y₂ − y₁)</div></div></div><div class="step"><b><i>7</i>رتّب</b><p>كل اللي رقمه 1 في ناحية، وكل اللي رقمه 2 في ناحية.</p><div class="f"><div>P₁ + <span class="fr"><span>1</span><span>2</span></span>ρv₁² + ρgy₁</div><div>= P₂ + <span class="fr"><span>1</span><span>2</span></span>ρv₂² + ρgy₂</div><div>P + <span class="fr"><span>1</span><span>2</span></span>ρv² + ρgy = const</div></div></div></article></section>
+
+<section id="c3"><label class="back" for="r0">رجوع للأبواب</label>
+<h2>الباب الثالث: الطاقة والكفاءة</h2>
+
+<article><h3><span>Mechanical Efficiency</span></h3><p class="hook">القاعدة الذهبية لكل الباب: <b>الكفاءة = اللي استفدته ÷ اللي دفعته</b></p>
+<p>الطاقة الميكانيكية مش بتتحول كلها؛ جزء بيضيع حرارة بسبب الاحتكاك. عشان كده <b dir="ltr">E out = E in − E loss</b>.</p>
+<ul><li>الكفاءة دايماً بين 0 و 1 (0% إلى 100%). لو طلعت أكبر من 1 يبقى قلبت البسط والمقام.</li><li>مثال: كفاءة 74% معناها 26% من الداخل ضاع حرارة.</li></ul>
+<div class="f"><div>η<sub>mech</sub> = <span class="fr"><span>E<sub>out</sub></span><span>E<sub>in</sub></span></span></div><div>= 1 − <span class="fr"><span>E<sub>loss</sub></span><span>E<sub>in</sub></span></span></div></div></article>
+
+<article><h3><span>Pump و Turbine Efficiency</span></h3><p class="hook">احفظها: <b>المضخة بتدّي المية، والتوربينة بتاخد من المية</b></p>
+<ul><li><b class="term">Pump</b>بتدفع شغل عمود (shaft in) وتستفيد زيادة طاقة المية. يبقى المية فوق (في البسط).</li><li><b class="term">Turbine</b>بتدفع من طاقة المية وتستفيد شغل عمود (shaft out). يبقى المية تحت (في المقام).</li><li>القيمة المطلقة |ΔĖ| عشان طاقة المية بتقل في التوربينة، ومش عايزين كفاءة بالسالب.</li></ul>
+<div class="f"><div>η<sub>pump</sub> = <span class="fr"><span>ΔĖ<sub>fluid</sub></span><span>Ẇ<sub>shaft,in</sub></span></span></div><div>= <span class="fr"><span>Ẇ<sub>pump,u</sub></span><span>Ẇ<sub>pump</sub></span></span></div><div>η<sub>turbine</sub> = <span class="fr"><span>Ẇ<sub>shaft,out</sub></span><span>|ΔĖ<sub>fluid</sub>|</span></span></div><div>= <span class="fr"><span>Ẇ<sub>turbine</sub></span><span>Ẇ<sub>turbine,e</sub></span></span></div></div></article>
+
+<article><h3><span>Motor, Generator, Overall</span></h3><p class="hook">احفظها: <b>Motor: كهربا ← حركة. Generator: حركة ← كهربا</b></p>
+<ul><li>المقام دايماً هو الداخل: الموتور داخله كهربا، والمولد داخله شغل عمود.</li><li>الـ Overall لجهازين ورا بعض = <b>حاصل ضرب</b> الكفاءتين، مش جمعهم.</li><li>مثال: موتور 0.9 ومضخة 0.8 يبقى الكلي 0.72.</li></ul>
+<div class="f"><div>η<sub>motor</sub> = <span class="fr"><span>Ẇ<sub>shaft,out</sub></span><span>Ẇ<sub>elec,in</sub></span></span></div><div>η<sub>gen</sub> = <span class="fr"><span>Ẇ<sub>elec,out</sub></span><span>Ẇ<sub>shaft,in</sub></span></span></div><div>η<sub>pump-motor</sub> = η<sub>pump</sub>·η<sub>motor</sub></div><div>= <span class="fr"><span>ΔĖ<sub>fluid</sub></span><span>Ẇ<sub>elec,in</sub></span></span></div><div>η<sub>turb-gen</sub> = η<sub>turb</sub>·η<sub>gen</sub></div><div>= <span class="fr"><span>Ẇ<sub>elec,out</sub></span><span>|ΔĖ<sub>fluid</sub>|</span></span></div></div></article><article><h3><span>قوانين حل المسائل</span></h3><p class="hook">خطوات أي مسألة: <b>معدل الكتلة، بعده طاقة المية، بعده الكفاءة</b></p><p>1. معدل الكتلة: الكثافة في معدل الحجم.</p><div class="f"><div>ṁ = ρQ</div></div><p>2. التغير في طاقة المية: ضغط + سرعة + ارتفاع (الخارج ناقص الداخل).</p><div class="f"><div>ΔĖ = ṁ [ <span class="fr"><span>P₂ − P₁</span><span>ρ</span></span></div><div>+ α <span class="fr"><span>V₂² − V₁²</span><span>2</span></span> + g(z₂ − z₁) ]</div></div><p>3. لو الارتفاع بس هو اللي اتغير:</p><div class="f"><div>ΔĖ = ṁgh</div></div><p>4. الطاقة الضايعة بتسخّن المية:</p><div class="f"><div>E<sub>loss</sub> = ṁcΔT</div><div>ΔT = <span class="fr"><span>E<sub>loss</sub></span><span>ṁc</span></span></div></div><p>5. توربينة فيها فقد في المواسير:</p><div class="f"><div>h<sub>turbine</sub> = z₁ − h<sub>L</sub></div></div></article>
+
+<article><h3><span>مثال: Turbine–Generator من بحيرة</span></h3>
+<p><bdi>h=50 m, ṁ=5000 kg/s, Ẇ_elec=1862 kW, η_gen=0.95</bdi></p>
+<div class="f"><div>gh = 9.81×50</div><div>= 0.491 kJ/kg</div><div>|ΔĖ| = 5000×0.491</div><div>= 2455 kW</div><div>η<sub>overall</sub> = <span class="fr"><span>1862</span><span>2455</span></span> ≈ 0.76</div><div>η<sub>turbine</sub> = <span class="fr"><span>0.76</span><span>0.95</span></span></div><div>= 0.80</div><div>Ẇ<sub>shaft</sub> = 0.80×2455 ≈ 1960 kW</div></div></article>
+
+<article><h3><span>مثال: كفاءة المضخة وارتفاع الحرارة</span></h3>
+<p><bdi>50 L/s, P: 100→300 kPa, motor 15 kW, η_motor=0.9</bdi></p>
+<div class="f"><div>Ẇ<sub>shaft</sub> = 0.9×15</div><div>= 13.5 kW</div><div>ΔĖ = 50×(300−100)/1000</div><div>= 10 kW</div><div>η<sub>pump</sub> = <span class="fr"><span>10</span><span>13.5</span></span></div><div>= 74.1%</div><div>E<sub>loss</sub> = 3.5 kW</div><div>ΔT = 3.5/(50×4.18)</div><div>= 0.017°C</div></div></article>
+
+<article><h3><span>مثال 3-12: توليد كهربا من سد</span></h3>
+<p><bdi>100 m³/s, z=120 m, hL=35 m, η=0.80</bdi></p>
+<div class="f"><div>h<sub>turbine</sub> = 120 − 35</div><div>= 85 m</div><div>Ẇ = ṁgh</div><div>= 10⁵×9.81×85</div><div>= 83.4 MW</div><div>Ẇ<sub>elec</sub> = 0.8×83.4</div><div>= 66.7 MW</div></div></article>
+
+<article><h3><span>مسألة 3-5</span></h3>
+<p>حرارة المية بترتفع <bdi>0.048°F</bdi> في مضخة، <bdi>Q=1.5 ft³/s</bdi>، قدرة العمود <bdi>23 hp</bdi>. احسب الكفاءة.</p>
+<details><summary>الحل</summary><div class="f"><div>ṁ = 62.4×1.5</div><div>= 93.6 lbm/s</div><div>E<sub>loss</sub> = ṁcΔT</div><div>= 93.6×1×0.048</div><div>= 4.49 Btu/s</div><div>Ẇ<sub>shaft</sub> = 23×0.7068</div><div>= 16.26 Btu/s</div><div>η = 1 − <span class="fr"><span>4.49</span><span>16.26</span></span></div><div>= 72.4%</div></div></details></article>
+
+<article><h3><span>مسألة 3-6</span></h3>
+<p>ضخ <bdi>70 L/s</bdi> لارتفاع <bdi>18 m</bdi> بقدرة كهربية <bdi>20.4 kW</bdi>. احسب كفاءة الوحدة وفرق الضغط.</p>
+<details><summary>الحل</summary><div class="f"><div>ΔĖ = ṁgz</div><div>= 70×9.81×18</div><div>= 12.36 kW</div><div>η = <span class="fr"><span>12.36</span><span>20.4</span></span></div><div>= 60.6%</div><div>ΔP = ρgz</div><div>= 1000×9.81×18</div><div>= 176.6 kPa</div></div></details></article>
+
+<article><h3><span>مسألة 3-11</span></h3>
+<p>مضخة زيت <bdi>25 kW, ρ=860, Q=0.1 m³/s, D: 8→12 cm, ΔP=250 kPa, η_motor=0.9, α=1.05</bdi>. احسب كفاءة المضخة.</p>
+<details><summary>الحل</summary><div class="f"><div>Ẇ<sub>shaft</sub> = 0.9×25</div><div>= 22.5 kW</div><div>V1 = 19.89 m/s</div><div>V2 = 8.84 m/s</div><div>ΔĖ = QΔP + ṁα(V2² − V1²)/2</div><div>ΔĖ = 25 − 14.34</div><div>= 10.66 kW</div><div>η = <span class="fr"><span>10.66</span><span>22.5</span></span></div><div>= 47.4%</div></div></details></article>
+</section>
+</main>
+
+<div id="prog"></div>
+<div id="quiz" hidden role="dialog" aria-label="أسئلة على الأبواب"><div><div id="qtop"><button type="button" id="qclose">رجوع</button><span id="qscore" aria-live="polite"></span><i id="qscale"><i></i></i></div><div id="qlist"></div><button type="button" id="qsend">سلّم الامتحان</button><div id="qres" class="qc" hidden></div><button type="button" id="qagain">ابدأ من الأول</button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
